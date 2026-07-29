@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# DuckDB database file
+*.duckdb
+
+# raw data (not versioned, per your own architecture notes)
+data/raw/
+# Streamlit secrets (never commit tokens)
+.streamlit/secrets.toml
+
+# Python virtual environments
+venv/
+**/venv/
+__pycache__/
+*.pyc
+
+# leftover scratch/test files
+**/_to_delete/

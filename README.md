@@ -1,4 +1,4 @@
-# ABC Retail Data Lakehouse
+# Retail Data Lakehouse
 
 A Bronze/Silver/Gold data lakehouse pipeline for a fictional Saudi retail chain, built as a personal, hands-on learning project.
 

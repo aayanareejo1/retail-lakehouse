@@ -504,7 +504,7 @@ def main():
     df = query_filtered(*filter_args, selected_city)
 
     st.title("ABC Retail - Gold Layer Dashboard")
-    st.caption("Live query against the Bronze -> Silver -> Gold warehouse. A personal learning project, not a commercial product.")
+    st.caption("Live query against the Bronze -> Silver -> Gold warehouse. Built during an SNB internship using a fictional retail chain.")
 
     # ---- Headline numbers (custom KPI cards, profit colored green/red) ----
     total_sales = df["TotalAmount"].sum()
